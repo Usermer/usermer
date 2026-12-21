@@ -87,9 +87,9 @@ Telco Customer Churn	Statistical feature analysis, preprocessing and association
   <img src="https://github-readme-stats.vercel.app/api?username=usermer&amp;show_icons=true&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=false" alt="GitHub statistics" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usermer&amp;layout=compact&amp;theme=catppuccin_mocha&amp;hide_border=true&amp;langs_count=6" alt="Top languages" width="48%" />
 </p><p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=usermer&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" width="75%" />
+  <img src="https://streak-stats.demolab.com/?user=usermer&amp;theme=tokyonight&amp;hide_border=true" alt="Contribution streak" width="75%" />
 </p><p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=usermer&amp;theme=tokyo-night&amp;hide_border=true&amp;color=CBA6F7&amp;line=B983FF&amp;point=89DCEB&amp;area=true" alt="Contribution activity graph" width="95%" />
+  <a href="https://github.com/usermer"><img src="https://ghchart.rshah.org/B983FF/usermer" alt="GitHub contribution calendar" width="95%" /></a>
 </p><p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="" width="100%" />
 </p><p align="center">
